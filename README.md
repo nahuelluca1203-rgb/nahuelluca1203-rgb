@@ -1,5 +1,4 @@
-#  Trabajo practico Emprendurismo
-Lucas Nahuel Cioccale Pizarro
+#  Lucas Nahuel Cioccale Pizarro
 
 ## 
 
